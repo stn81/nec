@@ -34,3 +34,9 @@ VALUE如果为@开头，则从文件中读取value内容
 # reset partition offset
 ./outputs/bin/nec offset -a set -p PARTITION -o OFFSET
 ```
+
+## License
+
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+Licensed under the [MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE).
